@@ -1,0 +1,11 @@
+# --- DEPENDENCY AND ENVIRONMENT FILES ---
+venv
+__pycache__
+*.pyc
+
+.env 
+
+
+# --- LARGE MODEL FILES ---
+.huggingface
+.cache
